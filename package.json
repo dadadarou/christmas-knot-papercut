@@ -1,0 +1,30 @@
+{
+  "name": "christmas-knot-papercut",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio src/index.tsx",
+    "render": "node render.mjs",
+    "preview": "node render.mjs --preview",
+    "studio-render": "remotion render src/index.tsx ChristmasKnot film-studio.mp4",
+    "stills": "node render.mjs --stills"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.80",
+    "@remotion/cli": "4.0.357",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "remotion": "4.0.357",
+    "three": "0.179.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.10",
+    "typescript": "5.9.2"
+  },
+  "license": "MIT",
+  "description": "45s vertical papercut-style animated short drawn entirely in code (Remotion + Canvas)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dadadarou/christmas-knot-papercut.git"
+  }
+}
